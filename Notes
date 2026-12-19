@@ -1,0 +1,6 @@
+How to run:
+1) (.venv) lochan@lochan-ThinkPad-P1-Gen-2:~/workspace/EatWithBatul/backend$ uvicorn app.main:app --reload
+2) lochan@lochan-ThinkPad-P1-Gen-2:~/workspace/EatWithBatul/mobile$ npm run android
+3) lochan@lochan-ThinkPad-P1-Gen-2:~/workspace/EatWithBatul/mobile$ npm start -- --reset-cache
+
+

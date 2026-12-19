@@ -1,0 +1,11 @@
+DB Password : c0353e011300066be284cf2a9323f2cc
+DB Name : ewb
+DB User : ewb
+
+-To Create Owner
+python -m app.create_owner you@example.com "Chan"
+
+"email": "sophia@ewb.com",
+  "name": "Sophia Khan",
+  "phone": "9876543210",
+  "role": "client"
